@@ -1,38 +1,41 @@
 # Hi, I'm Vishnu Kumar A.K. 👋
 
-**Data Scientist & AI Engineer** | M.S. Software Engineering @ Arizona State University (2026)
+**Founding Software Engineer at Morozko Forge** | M.S. Software Engineering, Arizona State University (2026)
 
-I build intelligent systems — from LLM-powered applications and ML pipelines to data-driven analytics platforms. Currently working as a Research Aide at ASU on LLM-based research and as a Business Data Analyst Intern at Morozko Forge.
+I build full-stack platforms, the integrations between systems, and the cloud infrastructure underneath them. At Morozko Forge, a cold-plunge manufacturer, I built the company's customer platform from the ground up (web, Android/iOS apps and cloud backend). It lets customers control their ice baths by phone and has helped drive new sales.
 
 ---
 
-### 🔬 What I'm Working On
+### 🔧 What I Work On
 
-- **LLM Research** — Building RAG systems, fine-tuning open-source models (LLaMA, Mistral), and developing evaluation frameworks
-- **ML Engineering** — End-to-end pipelines for predictive modeling, from feature engineering to production deployment
-- **Data Analytics** — Procurement systems, business intelligence dashboards, and automated reporting pipelines
+- **Full-stack platforms:** React and TypeScript front ends, Node.js and Python backends, SQL data models, Android/iOS apps
+- **Integrations:** REST APIs, signed webhooks, partner integrations, and the retries and monitoring that keep them reliable
+- **Cloud infrastructure:** self-hosted messaging on Oracle Cloud, Docker, Kubernetes (GKE), CI/CD with GitHub Actions
+- **AI tooling:** LLM workflows with RAG, and MCP servers that give AI assistants real tools
 
 ### 🛠️ Tech Stack
 
-**AI/ML:** Python · PyTorch · TensorFlow · scikit-learn · LangChain · Hugging Face · XGBoost · SHAP
+**Languages:** Python · TypeScript · JavaScript · SQL
 
-**Data:** Pandas · NumPy · SQL · Matplotlib · Plotly · Tableau · Power BI
+**Backend & Frontend:** Node.js · Express · FastAPI · Django · React · REST APIs
 
-**Engineering:** FastAPI · React · Docker · AWS · Git · PostgreSQL
+**Data:** PostgreSQL · MySQL · SQL Server · Redis · Google BigQuery · Apache Airflow · Apache Kafka
 
-**LLM Tools:** OpenAI API · ChromaDB · LangGraph · Ollama · RAG Pipelines · Prompt Engineering
+**Cloud & DevOps:** Google Cloud · Oracle Cloud · Linux · Docker · Kubernetes · GitHub Actions · CI/CD
+
+**AI:** OpenAI API · RAG · ChromaDB · Ollama · LangChain · MCP
 
 ### 📌 Featured Projects
 
-| Project | Description | Stack |
+| Project | What it does | Stack |
 |---------|-------------|-------|
-| [**RAG Research Assistant**](https://github.com/Vishu-ak/rag-research-assistant) | Retrieval-augmented generation system for academic research with hybrid retrieval and source citations | LangChain · ChromaDB · FastAPI |
-| [**Customer Churn Prediction**](https://github.com/Vishu-ak/customer-churn-prediction) | End-to-end ML pipeline with XGBoost ensemble achieving 94% AUC-ROC, deployed as a scoring API | scikit-learn · XGBoost · FastAPI |
-| [**LLM Eval Framework**](https://github.com/Vishu-ak/llm-eval-framework) | Benchmarking toolkit for evaluating LLMs across TruthfulQA, MMLU, and custom domains | PyTorch · Hugging Face · asyncio |
-| [**Supply Chain Analytics**](https://github.com/Vishu-ak/supply-chain-analytics) | Procurement analytics platform with vendor scoring, demand forecasting, and interactive dashboards | Pandas · Plotly · Streamlit · Prophet |
+| [**WFM Integration Hub**](https://github.com/Vishu-ak/wfm-integration-hub) | Syncs approved timecards from a workforce management API to payroll, with field mapping, retries, a dead-letter queue and signed webhooks | TypeScript · Node.js · Docker · Kubernetes |
+| [**ResumeForge MCP**](https://github.com/Vishu-ak/resumeforge-mcp) | Open-source MCP server that lets AI assistants tailor resumes to job postings, with CI/CD to Docker and npm | TypeScript · Node.js · Vitest |
+| [**RAG Research Assistant**](https://github.com/Vishu-ak/rag-research-assistant) | Retrieval-augmented research assistant with hybrid retrieval and source citations | LangChain · ChromaDB · FastAPI |
+| [**Supply Chain Analytics**](https://github.com/Vishu-ak/supply-chain-analytics) | Procurement analytics with vendor scoring, demand forecasting and dashboards | Python · Plotly · Streamlit |
 
 ### 📫 Let's Connect
 
-- **Email:** vadhilak@asu.edu
+- **Email:** vishnukumarak2002@gmail.com
 - **LinkedIn:** [vishnu-kumar-ak](https://linkedin.com/in/vishnu-kumar-ak)
 - **Portfolio:** [vishu-ak.github.io](https://vishu-ak.github.io)
